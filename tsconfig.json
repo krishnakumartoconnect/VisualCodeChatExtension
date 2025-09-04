@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "commonjs",
+    "outDir": "out",
+    "lib": ["es6"],
+    "strict": true,
+    "esModuleInterop": true
+  },
+  "include": ["src", "src/web/webview.html.ts"]
+}
